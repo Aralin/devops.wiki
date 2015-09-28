@@ -17,6 +17,6 @@ Question Why (qw) is a concept tool for building database driven applications wi
 
 CIT is a framework for tool and process integration. You can plug information about any other tool in the environment you use through new custom objects, create relationships between those objects, workflows, automation and drive the other tools from a single place, while recording the interactions and flows and providing insight into the operations of the development environment. CIT is extension of QW.
 
-### DuMaS: Document micro Management System
+### DMS: DμMaS, a Document micro Management System
 
 Document versioning and management system based on QW.
