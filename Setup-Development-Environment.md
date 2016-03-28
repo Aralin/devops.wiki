@@ -41,7 +41,7 @@ Legend:
 
 3) Enable Mouse
 
-`:# apt-get install gpm`
+    :# apt-get install gpm
 
 4) Change hostname to ubus
 
@@ -51,7 +51,7 @@ Legend:
 
 5) Install SSHD - avoid python3 install through recommended packages
 
-:# apt-get install openssh-server --no-install-recommends
+    :# apt-get install openssh-server --no-install-recommends
 
 6) Install Docker
 
@@ -63,21 +63,21 @@ Legend:
 
 7) Snapshot VM
 
-`:# shutdown -h now`
+    :# shutdown -h now
 
 ## QW Development Changelog
 
 0) Install Git
 
-`:# apt-get install --no-install-recommends git`
+    :# apt-get install --no-install-recommends git
 
 1) Install Postgresql Client
 
-`:# apt-get install --no-install-recommends postgresql-client`
+    :# apt-get install --no-install-recommends postgresql-client
 
 2) Install DBD driver for PERL
 
-`:# apt-get install --no-install-recommends libdbd-pg-perl`
+    :# apt-get install --no-install-recommends libdbd-pg-perl
 
 3) Pull sources from github
 
