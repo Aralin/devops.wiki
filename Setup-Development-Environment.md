@@ -89,7 +89,7 @@ Legend:
     ;$ docker pull postgres
     :$ docker run --name qw-postgres -e POSTGRES_PASSWORD=postgres -d postgres
     :$ PG_CONTAINER_IP=$(docker inspect -f '{{ .NetworkSettings.IPAddress }}' qw-postgres)
-    :$ QW_DB=qw:question@${PG_CONTAINER_IP}:5432/qw
+    :$ export QW_DB=qw:question@${PG_CONTAINER_IP}:5432/qw
 
 5) Create the database
 
