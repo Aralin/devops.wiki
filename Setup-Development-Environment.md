@@ -94,7 +94,7 @@ Legend:
 5) Create the database
 
     :$ cd ~/devops/qw/db/pg
-    :$ PGPASSWORD=postgres psql -h $PG_CONTAINER_IP -p 5432 -d postgres -U postgres create.sql
+    :$ ./create.sh
 
 6) Test database connection
 
